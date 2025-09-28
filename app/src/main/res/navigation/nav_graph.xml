@@ -1,0 +1,54 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.mysports.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- My Account -->
+    <fragment
+        android:id="@+id/myAccountFragment"
+        android:name="com.example.mysports.MyAccountFragment"
+        android:label="My Account"
+        tools:layout="@layout/fragment_my_account" />
+
+    <!-- Profile -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.mysports.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <!-- Sports -->
+    <fragment
+        android:id="@+id/mySportsFragment"
+        android:name="com.example.mysports.MySportsFragment"
+        android:label="Sports"
+        tools:layout="@layout/fragment_my_sports" >
+        <action
+            android:id="@+id/action_mySports_to_basketball"
+            app:destination="@id/basketballFragment" />
+        <action
+            android:id="@+id/action_mySports_to_soccer"
+            app:destination="@id/soccerFragment" />
+    </fragment>
+
+    <!-- Secondary sports pages -->
+    <fragment
+        android:id="@+id/basketballFragment"
+        android:name="com.example.mysports.MyAccountFragment.BasketballFragment"
+        android:label="Basketball"
+        tools:layout="@layout/fragment_basketball" />
+
+    <fragment
+        android:id="@+id/soccerFragment"
+        android:name="com.example.mysports.SoccerFragment"
+        android:label="Soccer"
+        tools:layout="@layout/fragment_soccer" />
+</navigation>
